@@ -35,9 +35,9 @@ Targeting **IT Specialist**, **Network & Technical Support**, and **Security / D
 ---
 
 ### Featured Projects
-- **[AMSA — AI-Based Multilingual Sentiment Analysis System](https://github.com/abdelazezawad904-sys/amsa-trilingual-sentiment)**
+- **[AMSA — AI-Based Multilingual Sentiment Analysis System](https://github.com/abdelaziz-awad-hussein/amsa-trilingual-sentiment)**
   *Graduation Project* · Trilingual sentiment analysis (Arabic MSA & dialects, English, French) using **XLM-RoBERTa + PEFT LoRA**, **FastAPI**, **Streamlit**, and automated PDF/CSV reporting (**91.5% accuracy**, **0.914 macro F1**).
-- **[Elite — Python Fundamentals Learning Hub](https://github.com/abdelazezawad904-sys/elite-python-learning-hub)**
+- **[Elite — Python Fundamentals Learning Hub](https://github.com/abdelaziz-awad-hussein/elite-python-learning-hub)**
   Structured self-paced Python study repository with 13 chapters, quick-reference summaries, quizzes, and study resources.
 
 ---
