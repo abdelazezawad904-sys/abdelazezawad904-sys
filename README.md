@@ -1,4 +1,4 @@
-# Hi, I'm Abdelazeez Awad 👋
+# Hi, I'm Abdelaziz Awad Hussein 👋
 
 **Fresh IT Graduate | Damietta University (Faculty of Computers and Artificial Intelligence)**  
 Targeting **IT Specialist**, **Network & Technical Support**, and **Security / DevSecOps** roles.
